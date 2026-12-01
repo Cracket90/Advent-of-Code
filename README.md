@@ -10,6 +10,6 @@ Advent of Code is an annual Advent calendar of small programming puzzles for a v
 2. Place the input file in the same directory as the corresponding Python script.
 3. Run the script:
    ```bash
-   python3 day8.py
+   python3 program_day08.py
 
 Enjoy the code! 🎉
