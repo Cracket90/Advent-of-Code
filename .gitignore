@@ -4,10 +4,13 @@ __pycache__/
 *$py.class
 
 # Advent of Code input files
-input.txt
+*.txt
 
 # C extensions
 *.so
+
+# VisualStudioCode
+.vscode/*
 
 # Distribution / packaging
 .Python
